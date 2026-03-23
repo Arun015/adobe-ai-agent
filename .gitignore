@@ -1,0 +1,19 @@
+# API keys — never commit this
+.env
+
+# Virtual environment
+venv/
+
+# Built indexes — reviewer runs ingest.py to generate these
+faiss_index/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated evaluation output
+evaluation/results.png
+
+# macOS
+.DS_Store

@@ -1,0 +1,46 @@
+# Ground truths verified directly from Adobe 10-K PDFs (FY2021-FY2024)
+
+- question: "What was Adobe's total revenue in fiscal year 2023?"
+  ground_truth: "19,409 million dollars"
+
+- question: "What was Adobe's total revenue in fiscal year 2022?"
+  ground_truth: "17,606 million dollars"
+
+- question: "What was Adobe's total revenue in fiscal year 2021?"
+  ground_truth: "15,785 million dollars"
+
+- question: "How much revenue did the Digital Media segment generate in FY2023?"
+  ground_truth: "14,216 million dollars"
+
+- question: "How much revenue did the Digital Experience segment generate in FY2023?"
+  ground_truth: "4,893 million dollars"
+
+- question: "What percentage of Adobe's revenue came from subscriptions in FY2023?"
+  ground_truth: "94 percent of total revenue"
+
+- question: "What was Adobe's total Digital Media Annual Recurring Revenue at the end of fiscal 2023?"
+  ground_truth: "approximately 15.17 billion dollars as of December 1 2023"
+
+- question: "What was Adobe's total Digital Media Annual Recurring Revenue at the end of fiscal 2022?"
+  ground_truth: "13.97 billion dollars as reported in FY2022 annual report (restated to 13.26 billion in FY2023 report due to currency rate adjustments)"
+
+- question: "What key risks did Adobe highlight in its FY2023 annual report?"
+  ground_truth: "macroeconomic uncertainty, competition from AI companies, cybersecurity threats, Figma termination impact, foreign currency fluctuations"
+
+- question: "What key risks did Adobe highlight in its FY2022 annual report?"
+  ground_truth: "economic downturns, inflation, geopolitical tensions including Russia Ukraine war impact on ARR, foreign currency fluctuations"
+
+- question: "Where are Adobe's employees located geographically as of FY2023?"
+  ground_truth: "approximately 50 percent of employees located outside United States"
+
+- question: "What was Adobe's research and development expense in FY2023?"
+  ground_truth: "3,473 million dollars representing 18 percent of total revenue"
+
+- question: "What was Adobe's operating income in FY2023?"
+  ground_truth: "operating income approximately 6,818 million dollars"
+
+- question: "What were Adobe's stated strategic priorities in its FY2024 annual report?"
+  ground_truth: "AI integration across Creative Cloud Document Cloud and Experience Cloud, Adobe Firefly generative AI platform, expanding enterprise customer relationships"
+
+- question: "What was Adobe's operating income and operating margin in FY2022?"
+  ground_truth: "operating income 6,098 million on total revenue of 17,606 million representing approximately 34.6 percent operating margin"
